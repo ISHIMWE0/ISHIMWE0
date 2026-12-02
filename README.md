@@ -26,12 +26,14 @@ I am a software development student passionate about building practical solution
 
 ## 🚀 My Projects
 
-| # | Project | Technologies | Description | Status |
-|---|---|---|---|---|
-| 01 | Special Login System | PHP, MongoDB | User authentication system with email OTP verification | Completed |
-| 02 | Patient Records System | Node.js, MongoDB | Patient records management application | In Development |
-| 03 | Mini SPMS | PHP, MySQL | Student Project Management System | In Development |
-| 04 | Health Reminder System | Node.js, Twilio | A system concept for sending health reminders | Planning |
+## 🚀 My Projects
+
+| # | Project | Technologies | Description | Status | Project Link |
+|---|---|---|---|---|---|
+| 01 | Special Login System | PHP, MongoDB | User authentication system with email OTP verification | Completed | [View Project](----------) |
+| 02 | Patient Records System | Node.js, MongoDB | Patient records management application | In Development | [View Project](----) |
+| 03 | Mini SPMS | PHP, MySQL | Student Project Management System | In Development | [View Project](-----) |
+| 04 | Health Reminder System | Node.js, Twilio | A system concept for sending health reminders | Planning | [View Project](https://medreminder.rw/) |
 
 ## 🎯 Current Goals
 
